@@ -1,0 +1,140 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Phetsarath&display=swap');
+
+* {
+  font-family: 'Phetsarath', 'Phetsarath OT', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f2f5;
+  margin: 0;
+  color: #333;
+  display: inline;
+  text-align: center;
+}
+
+.main-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ເມນູ Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  
+  background: white;
+  padding: 8px;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #555;
+  padding: 10px 25px;
+  border-radius: 40px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.nav-link.active {
+  background: #007bff;
+  color: white;
+}
+
+/* Card ເນື້ອຫາ */
+.content-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* ຈັດການ Input */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+}
+
+.btn-add {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-add.edit-mode {
+  background: #ffc107;
+  color: #333;
+}
+
+/* ລາຍການ To-do */
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #f9f9f9;
+  transition: 0.2s;
+}
+
+.task-item:hover {
+  background: #fcfcfc;
+}
+
+.task-text {
+  cursor: pointer;
+  flex: 1;
+}
+
+.completed .task-text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.btn-edit { background: none; color: #007bff; border: none; cursor: pointer; margin-right: 10px; }
+.btn-delete { background: none; color: #dc3545; border: none; cursor: pointer; }
+
+/* Profile Card */
+.profile-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  font-size: 60px;
+  background: #e9ecef;
+  width: 100px;
+  height: 100px;
+  line-height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+}
